@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Flask
+server/instance/*.db
+server/.pipenv/
+server/.venv/
+
+# Node
+client/node_modules/
+client/dist/
+
+# OS
+.DS_Store
